@@ -1,0 +1,13 @@
+# Dữ liệu riêng của bạn (không đẩy lên GitHub)
+data/*
+!data/*.example.csv
+.env
+
+# Dữ liệu chạy: profile Chrome (có cookie), ảnh tải về, cache
+work/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
